@@ -39,6 +39,7 @@ This repository contains my solutions to LeetCode and other DSA problems, organi
 | [0056-merge-intervals](https://github.com/Lincolntinodaishe/dsa-practice/tree/master/0056-merge-intervals) |
 | [0066-plus-one](https://github.com/Lincolntinodaishe/dsa-practice/tree/master/0066-plus-one) |
 | [0074-search-a-2d-matrix](https://github.com/Lincolntinodaishe/dsa-practice/tree/master/0074-search-a-2d-matrix) |
+| [0088-merge-sorted-array](https://github.com/Lincolntinodaishe/dsa-practice/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Lincolntinodaishe/dsa-practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0134-gas-station](https://github.com/Lincolntinodaishe/dsa-practice/tree/master/0134-gas-station) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Lincolntinodaishe/dsa-practice/tree/master/0150-evaluate-reverse-polish-notation) |
@@ -130,6 +131,7 @@ This repository contains my solutions to LeetCode and other DSA problems, organi
 | [0016-3sum-closest](https://github.com/Lincolntinodaishe/dsa-practice/tree/master/0016-3sum-closest) |
 | [0049-group-anagrams](https://github.com/Lincolntinodaishe/dsa-practice/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/Lincolntinodaishe/dsa-practice/tree/master/0056-merge-intervals) |
+| [0088-merge-sorted-array](https://github.com/Lincolntinodaishe/dsa-practice/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/Lincolntinodaishe/dsa-practice/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/Lincolntinodaishe/dsa-practice/tree/master/0179-largest-number) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Lincolntinodaishe/dsa-practice/tree/master/0215-kth-largest-element-in-an-array) |
@@ -276,6 +278,7 @@ This repository contains my solutions to LeetCode and other DSA problems, organi
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Lincolntinodaishe/dsa-practice/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Lincolntinodaishe/dsa-practice/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Lincolntinodaishe/dsa-practice/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0088-merge-sorted-array](https://github.com/Lincolntinodaishe/dsa-practice/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/Lincolntinodaishe/dsa-practice/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/Lincolntinodaishe/dsa-practice/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Lincolntinodaishe/dsa-practice/tree/master/0142-linked-list-cycle-ii) |
